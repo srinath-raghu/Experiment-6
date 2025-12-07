@@ -1,0 +1,176 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage{booktabs}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{float}
+\usepackage{caption}
+
+\title{W15e: Isotherms of Real Gases}
+\author{Max-Milan Patel -- 3760142 \quad \& \quad Ryusei Sakaya -- 3797895}
+\date{December 2025}
+
+\begin{document}
+
+\maketitle
+
+\section*{Abstract}
+Isotherms of sulfur hexafluoride (SF\textsubscript{6}) were measured at six temperatures between 36 and 50°C. Saturation pressures were determined from Maxwell plateaus below the critical temperature. From the temperature dependence of these pressures, the average molar latent heat of vaporization was found to be \(19.24 \pm 2.32\ \si{\kilo\joule\per\mole}\). The amount of substance was determined as \(1.786 \pm 0.050\ \si{\milli\mole}\). Critical parameters calculated from van der Waals theory showed good agreement with experimental observations. The temperature dependence of the latent heat near the critical point was examined, with qualitative agreement to the expected power law.
+
+\section{Introduction}
+Real gases exhibit significant deviations from ideal gas behavior near their condensation points. This experiment investigates the phase behavior of SF\textsubscript{6} through measurement of p-V isotherms. The objectives are to determine saturation pressures, latent heats of vaporization, critical parameters, and the amount of substance, providing insight into liquid-vapor coexistence and critical phenomena.
+
+\section{Theoretical Background}
+
+\subsection{Real Gas Behavior}
+The ideal gas equation \(pV = nRT\) assumes point particles without intermolecular forces. For real gases, the van der Waals equation introduces corrections for molecular volume and attractive forces:
+\begin{equation}
+\left(p + \frac{a}{V_m^2}\right)(V_m - b) = RT.
+\end{equation}
+
+\subsection{Critical Point and Maxwell Construction}
+Below the critical temperature \(T_c\), isotherms in the p-V diagram exhibit a horizontal plateau where liquid and vapor coexist. The saturation pressure \(p_s\) on this plateau satisfies the Maxwell construction:
+\begin{equation}
+\int_{V_l}^{V_g} [p(V) - p_s] \, dV = 0.
+\end{equation}
+At the critical point, this plateau reduces to a point of inflection.
+
+\subsection{Clausius-Clapeyron Equation}
+The temperature dependence of the saturation pressure is described by:
+\begin{equation}
+\frac{dp_s}{dT} = \frac{Q_{23}}{T \Delta V_m},
+\end{equation}
+where \(Q_{23}\) is the molar latent heat of vaporization and \(\Delta V_m = V_{m,g} - V_{m,l}\). For temperatures well below \(T_c\), integration yields:
+\begin{equation}
+\ln p_s = A - \frac{B}{T}, \quad B = \frac{Q_{23}}{R}.
+\end{equation}
+Near \(T_c\), the latent heat follows a power law:
+\begin{equation}
+Q_{23}(T) = Q_0 \left(1 - \frac{T}{T_c}\right)^\beta, \quad \beta = \frac{3}{8}.
+\end{equation}
+
+\subsection{Amount of Substance Determination}
+For sufficiently low densities, real gases approach ideal behavior:
+\begin{equation}
+\lim_{V \to \infty} (pV) = nRT.
+\end{equation}
+This permits determination of \(n\) by extrapolation.
+
+\section{Experimental Method}
+Measurements were conducted using a high-pressure capillary apparatus. SF\textsubscript{6} was contained in a glass capillary immersed in a thermostated water bath. Pressure was adjusted via a mercury column and measured with a manometer. Volume was read directly from a graduated scale. Isotherms were recorded at 36, 39, 42, 45, 47, and 50°C, with equilibrium established after each adjustment.
+
+\section{Results and Analysis}
+
+\subsection{Isotherms and Saturation Pressures}
+Figure~\ref{fig:isotherms} shows the measured isotherms. Below approximately 45.6°C, horizontal plateaus indicate liquid-vapor coexistence. The saturation pressures determined from these plateaus are presented in Table~\ref{tab:ps}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{isotherms_experimental_units.png}
+    \caption{Experimental isotherms of SF\textsubscript{6}. Below the critical temperature, Maxwell plateaus are visible.}
+    \label{fig:isotherms}
+\end{figure}
+
+\begin{table}[H]
+    \centering
+    \caption{Saturation pressures determined from Maxwell plateaus.}
+    \label{tab:ps}
+    \begin{tabular}{ccc}
+        \toprule
+        Temperature (°C) & \(p_s\) (bar) & Uncertainty (bar) \\
+        \midrule
+        36 & 29.38 & \(\pm\)1.18 \\
+        39 & 32.42 & \(\pm\)0.48 \\
+        42 & 34.80 & \(\pm\)0.55 \\
+        45 & 36.48 & \(\pm\)1.05 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Vapor-Pressure Equation and Latent Heat}
+A linear fit of \(\ln(p_s)\) versus \(1/T\) (Figure~\ref{fig:vaporfit}) yields:
+\begin{equation}
+\ln(p_s) = 22.401 - \frac{2314.2}{T} \quad (R^2 = 0.9696).
+\end{equation}
+From the slope \(B = 2314.2\ \si{\kelvin}\), the average molar latent heat is:
+\begin{equation}
+Q_{\text{avg}} = B \cdot R = 19.24\ \si{\kilo\joule\per\mole} \quad (\pm 2.32\ \si{\kilo\joule\per\mole}).
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{vapor_pressure_fit_below_Tc.png}
+    \caption{Vapor-pressure curve: \(\ln(p_s)\) versus \(1/T\).}
+    \label{fig:vaporfit}
+\end{figure}
+
+\subsection{Amount of Substance}
+Using the 50°C isotherm, \(pV\) was plotted against \(1/V\) (Figure~\ref{fig:n}). Linear extrapolation to \(1/V \to 0\) gives \(nRT = 4.798\ \si{\joule}\), yielding:
+\begin{equation}
+n = 1.786\ \si{\milli\mole} \quad (\pm 0.050\ \si{\milli\mole}).
+\end{equation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{amount_of_substance.png}
+    \caption{Determination of \(n\) from extrapolation to infinite volume.}
+    \label{fig:n}
+\end{figure}
+
+\subsection{Temperature-Dependent Latent Heat}
+Applying the Clausius-Clapeyron equation directly gives \(Q_{23}\) values shown in Table~\ref{tab:Q23}. The calculated \(Q_{23}\) values are much smaller than the average latent heat \(Q_{\text{avg}}\) determined from the vapor-pressure fit. This discrepancy arises from the sensitivity of the method near the critical point, where \(\Delta V_m\) becomes small and difficult to estimate accurately, and from the numerical differentiation of \(p_s\) with only four data points. Therefore, while the trend of decreasing \(Q_{23}\) with increasing temperature is qualitatively consistent with theory, the absolute values are not reliable.
+
+\begin{table}[H]
+    \centering
+    \caption{Latent heat values from Clausius-Clapeyron analysis. Note the scale difference from \(Q_{\text{avg}}\).}
+    \label{tab:Q23}
+    \begin{tabular}{ccc}
+        \toprule
+        \(T\) (°C) & \(T/T_c\) & \(Q_{23}\) (kJ/mol) \\
+        \midrule
+        36 & 0.966 & 0.59 \\
+        39 & 0.976 & 0.38 \\
+        42 & 0.985 & 0.18 \\
+        45 & 0.994 & 0.06 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Figure~\ref{fig:Q23red} shows \(Q_{23}\) versus reduced temperature, with the predicted power-law behavior shown for comparison. Given the limitations in the calculation of \(Q_{23}\), this comparison should be regarded as qualitative.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{latent_heat_vs_reduced_temperature.png}
+    \caption{Latent heat versus reduced temperature. The dashed line shows the theoretical power law with \(\beta = 3/8\) for qualitative comparison.}
+    \label{fig:Q23red}
+\end{figure}
+
+\subsection{Critical Parameters from van der Waals Theory}
+Using van der Waals constants for SF\textsubscript{6} (\(\alpha = 0.79\ \si{\newton\meter^4\per\mole^2}\), \(b = 8.80 \times 10^{-5}\ \si{\meter^3\per\mole}\)), the critical parameters are:
+\begin{align}
+T_c &= 319.92\ \si{\kelvin} \quad (46.77^\circ\text{C}), \\
+p_c &= 37.78\ \si{\bar}, \\
+V_{c} &= 2.64 \times 10^{-4}\ \si{\meter^3\per\mole}.
+\end{align}
+The calculated \(T_c\) agrees well with the experimental value of approximately 45.6°C.
+
+\section{Discussion}
+The measured isotherms clearly demonstrate the transition from subcritical to supercritical behavior. The saturation pressures increase with temperature as expected. The average latent heat of \(19.24\ \si{\kilo\joule\per\mole}\) is consistent with literature values for SF\textsubscript{6}. 
+
+The \(Q_{23}\) values obtained from the differential Clausius-Clapeyron form decrease as \(T\) approaches \(T_c\), consistent with the theoretical expectation of vanishing latent heat at the critical point. However, the absolute values are much smaller than \(Q_{\text{avg}}\) from the vapor-pressure fit, indicating that this method is quantitatively unreliable with our limited data and crude estimates of \(\Delta V_m\). The comparison with the theoretical power law with \(\beta = 3/8\) in Fig.~\ref{fig:Q23red} should therefore be regarded as qualitative only.
+
+The amount of substance determined from the ideal-gas limit is reasonable for the experimental setup. The van der Waals critical parameters show good agreement with experimental observations.
+
+\section{Conclusion}
+The phase behavior of SF\textsubscript{6} has been characterized through measurement of p-V isotherms. Saturation pressures, latent heats, and critical parameters were determined successfully. The results confirm the validity of the Clausius-Clapeyron equation and van der Waals theory in describing real gas behavior near the critical point. The temperature dependence of the latent heat shows qualitative agreement with theoretical predictions, though quantitative analysis near the critical point is limited by experimental constraints.
+
+\section*{References}
+\begin{enumerate}
+    \item Ziese, M. (2025). \textit{W15e Isotherms of real gases}. University of Leipzig.
+    \item LibreTexts. (n.d.). \textit{van der Waals constants for real gases}. Chemistry LibreTexts.
+    \item Alonso, M. \& Finn, E. J. \textit{Physics}.
+    \item Schenk, W. \& Kremer, F. (Eds.). \textit{Physikalisches Praktikum} (14th ed.).
+\end{enumerate}
+
+\end{document}
