@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.11.19)  7 DEC 2025 15:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (MiKTeX 25.4) (preloaded format=pdflatex 2025.11.19)  7 DEC 2025 16:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -412,7 +412,7 @@ L3 programming layer <2025-10-09>
 Here is how much of TeX's memory you used:
  8580 strings out of 468080
  199921 string characters out of 5425771
- 577111 words of memory out of 5000000
+ 577109 words of memory out of 5000000
  37202 multiletter control sequences out of 15000+600000
  634391 words of font info for 63 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -431,7 +431,7 @@ rina/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C
 8.pfb><C:/Users/srina/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
 /cm/cmti12.pfb><C:/Users/srina/AppData/Local/Programs/MiKTeX/fonts/type1/public
 /cm-super/sfrm1200.pfb>
-Output written on "Lab report.pdf" (6 pages, 951894 bytes).
+Output written on "Lab report.pdf" (6 pages, 951896 bytes).
 PDF statistics:
  91 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
